@@ -1,0 +1,3 @@
+[submodule "Auto-Backup"]
+	path = Auto-Backup
+	url = https://github.com/raeesahmadit/Auto-Backup.git
